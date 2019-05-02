@@ -10,6 +10,10 @@ cargo init --bin --edition 2018 --name summer
 
 ### `step-02`
 
+Simply iterate over the arguments.
+
+### `step-03`
+
  - Add `hex` and `sha2` dependencies.
 
 Generate random files:
