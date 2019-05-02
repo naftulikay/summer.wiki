@@ -34,3 +34,17 @@ Build and time `summer` on them:
 cargo build --release
 target/release/summer tests/*.bin
 ```
+
+### `step-04`
+
+ - Add `rayon`
+ - Refactor into parallel execution.
+
+Build and time `summer` on them:
+
+```
+cargo build --release
+target/release/summer tests/*.bin
+```
+
+Should be _n_ times faster.
