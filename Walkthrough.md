@@ -30,5 +30,3 @@ Build and time `summer` on them:
 cargo build --release
 cargo run --release -- tests/*.bin
 ```
-
-:cool:
