@@ -32,5 +32,5 @@ Build and time `summer` on them:
 
 ```
 cargo build --release
-cargo run --release -- tests/*.bin
+target/release/summer tests/*.bin
 ```
