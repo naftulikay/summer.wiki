@@ -15,5 +15,5 @@ cargo init --bin --edition 2018 --name summer
 Generate random files:
 
 ```
-openssl rand -out tests/00.bin $((512 * 1024**2))
+seq 0 10 | parallel -j $(nproc) 'openssl rand -out tests/$(printf "%02d" {}).bin $((512 * 1024**2))'
 ```
