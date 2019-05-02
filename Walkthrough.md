@@ -17,3 +17,18 @@ Generate random files:
 ```
 seq 0 10 | parallel -j $(nproc) 'openssl rand -out tests/$(printf "%02d" {}).bin $((512 * 1024**2))'
 ```
+
+Time `sha256sum` on them:
+
+```
+time sha256sum tests/*.bin
+```
+
+Build and time `summer` on them:
+
+```
+cargo build --release
+cargo run --release -- tests/*.bin
+```
+
+:cool:
